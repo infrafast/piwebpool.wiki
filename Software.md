@@ -1,6 +1,7 @@
 Software
 
 Architecture
+![swarch](https://github.com/infrafast/piwebpool/blob/gh-pages/wiki/swarch.png)  
 
 Core  
 index.php  
