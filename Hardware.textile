@@ -2,10 +2,18 @@ Hardware
 
 Architecture
 
-Cabling
+
+Cabling  
+Connexion board  
+Carrier boards  
+Relays  
+  Treatment1  
+  Treatment2  
+  Power device (Pump heater)
+  Pump  
+
+Power  
 
 Spare part
-
-
 
 Step by step protoype assembly
