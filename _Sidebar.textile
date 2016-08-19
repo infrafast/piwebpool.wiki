@@ -1,4 +1,4 @@
 Usefull links
 "idleman blog":http://blog.idleman.fr/category/raspberry-pi/
-"5 open source automation:"http://www.fastcompany.com/3038442/elasticity/5-open-source-home-automation-projects-we-love"
+"5 open source automation":http://www.fastcompany.com/3038442/elasticity/5-open-source-home-automation-projects-we-love
 "Pool controller Hackster.io":https://www.hackster.io/mmackes/pool-controller-8dfa69
