@@ -16,8 +16,8 @@ DOMOTICZ
 
 Scripting
 
-Storage
-storage.lua
+Storage  
+storage.lua  
 
 Scheduler
  piwebpoolhourly.sh
