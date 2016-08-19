@@ -22,4 +22,7 @@ storage.lua
 Scheduler
  piwebpoolhourly.sh
  cronaction.php
+
 Utilities
+functions.php
+configuration.php
