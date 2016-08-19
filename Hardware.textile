@@ -3,3 +3,9 @@ Hardware
 Architecture
 
 Cabling
+
+Spare part
+
+
+
+Step by step protoype assembly
