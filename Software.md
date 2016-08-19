@@ -2,13 +2,13 @@ Software
 
 Architecture
 
-Core
-index.php
-graph.php
+Core  
+index.php  
+graph.php  
 
 
-Interfaces / API
-action.php
+Interfaces / API  
+action.php  
 
 Examples:  
 PLCLINK  
