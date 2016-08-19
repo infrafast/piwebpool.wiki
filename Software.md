@@ -10,9 +10,9 @@ graph.php
 Interfaces / API
 action.php
 
-Examples:
-PLCLINK
-DOMOTICZ
+Examples:  
+PLCLINK  
+DOMOTICZ  
 
 Scripting
 
@@ -23,6 +23,6 @@ Scheduler
  piwebpoolhourly.sh
  cronaction.php
 
-Utilities
-functions.php
-configuration.php
+Utilities  
+functions.php  
+configuration.php  
