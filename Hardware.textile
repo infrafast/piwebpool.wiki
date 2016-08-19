@@ -1,7 +1,7 @@
 Hardware
 
 Architecture
-
+!https://github.com/infrafast/piwebpool/blob/gh-pages/wiki/hwarch.png(hwarch)!
 
 Cabling  
 Connexion board  
