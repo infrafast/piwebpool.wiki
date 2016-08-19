@@ -1,3 +1,13 @@
 Welcome to the piwebpool wiki!
 
-Exmaple of realization
+
+Main screen
+
+
+Domoticz integration
+
+iPhone PLCL
+
+SmartPhone "Pilot"
+
+
