@@ -5,6 +5,11 @@ Welcome to the piwebpool wiki!
 * [Software](https://github.com/infrafast/piwebpool/wiki/Software)
 
 
+---------------------------------------------------------
+# [HOME](http://piwebpool.infrafast.com)
+---------------------------------------------------------
+- [blog](https://infrafast.github.io/)
+- [bugs/todolist/roadmap](https://github.com/infrafast/piwebpool/issues)
 
 
 
