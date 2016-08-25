@@ -3,7 +3,7 @@ Hardware
 Architecture
 !https://github.com/infrafast/piwebpool/blob/gh-pages/wiki/hwarch.png(hwarch)!
 
-Cabling
+**Cabling
 by defaut (see configuration.php), GPIO pin:  
 - pump relay=>11, you should cable the relay to replace your scheduler in the existing electric case   
 - treatment relay=>16,  
@@ -11,9 +11,13 @@ by defaut (see configuration.php), GPIO pin:
 - power outlet (should be connected to a relay that command a contactor)=>15   
 probes: connect your probes with USB carrier as defined in USBDevices.id file
 
+**Carrier boards and supported hardware:
+    - any ph,ORP and temperature probes should work
+    - the application is currently using the atlas-scientific EZO circuit with USB Isolation Carrier Board
+    - in case you want to interface with other circuit, all you have to do is adjusting getTemperature(), getORP() and getPh() in functions.php
 
 Connexion board  
-Carrier boards  
+  
 Relays  
   Treatment1  
   Treatment2  
