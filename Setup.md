@@ -110,3 +110,29 @@ Dependencies and third party tools (all pre-setup in the package):
     jquery                      :webpage scripting
     lua table persistence       :for persistent variable
     Thanks for the work of idleman 
+
+
+-------------------------------------------------------------------
+GIT AND SSH KEY USAGE QUICK GUIDE
+-------------------------------------------------------------------
+git status
+git add -A .                 
+git status
+git commit -a -m "comment"   
+git push origin master       
+
+git tag -a v1.4 -m "my version 1.4"
+git tag
+git show v1.4
+
+git push --follow-tags 
+git push --tags                    push all tags 
+
+git rm --cached <file>
+------------------------------------------------
+
+ssh-keygen -t rsa -b 4096 -C "info@infrafast.com"  
+eval "$(ssh-agent -s)"   
+ssh-add ~/.ssh/id_rsa  
+more ~/.ssh/id_rsa.pub -> copy in github  
+git clone git@github.com:infrafast/piwebpool.git  
