@@ -1,7 +1,7 @@
 # Software
 
 ****Architecture
-![swarch](https://github.com/infrafast/piwebpool/blob/gh-pages/wiki/swarch.png)  
+!https://github.com/infrafast/piwebpool/blob/gh-pages/wiki/swarch.png(swarch)! 
 
 ****Core  
 index.php  
